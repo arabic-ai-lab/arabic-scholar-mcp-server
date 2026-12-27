@@ -41,7 +41,7 @@ A Claude plugin that finds, reads and cites academic papers in Arabic and Englis
 الإضافة في طريقها إلى دليل Claude. حتى تُدرج، حمّلها من هذا المستودع في Claude Code:
 
 ```bash
-git clone https://github.com/EngDawood/arabic-scholar-mcp-server
+git clone https://github.com/arabic-ai-lab/arabic-scholar-mcp-server
 ```
 
 ```bash
@@ -97,7 +97,7 @@ claude --plugin-dir ./arabic-scholar-mcp-server
 The plugin is on its way to the Claude directory. Until it is listed, load it from this repository in Claude Code:
 
 ```bash
-git clone https://github.com/EngDawood/arabic-scholar-mcp-server
+git clone https://github.com/arabic-ai-lab/arabic-scholar-mcp-server
 ```
 
 ```bash
