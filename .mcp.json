@@ -2,7 +2,7 @@
   "mcpServers": {
     "arabic-scholar": {
       "type": "http",
-      "url": "https://arabic-scholars.engdawood.com/mcp"
+      "url": "https://mcp.arabic-scholar.dwdlab.dev/mcp"
     }
   }
 }
